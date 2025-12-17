@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: white;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #000;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.nav a, .dropbtn {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav a:hover { color: white; }
+
+/* Dropdown Menu */
+.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 4px;
+    top: 25px;
+    text-align: left;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    display: block;
+    font-size: 13px;
+    margin: 0;
+}
+
+.dropdown-content a:hover { background-color: #f1f1f1; color: black; }
+.dropdown:hover .dropdown-content { display: block; }
+.red-text { color: #ff4d4d !important; }
+
+/* Buttons & Icons */
+.btn-tariffs {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-tariffs:hover { background: white; color: black; }
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-link { color: white; text-decoration: none; font-size: 12px; }
+
+/* Main Content */
+.container {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 50px;
+}
+
+/* Cards */
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.card {
+    width: 320px; /* Фіксована ширина */
+    padding: 40px 20px;
+    border-radius: 20px;
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.4s ease, border 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border: 2px solid #555;
+}
+
+.card-light { background: linear-gradient(180deg, #2b2a16 0%, #1a1a1a 100%); }
+.card-optimal { background: linear-gradient(180deg, #2b1f16 0%, #1a1a1a 100%); }
+.card-max { background: linear-gradient(180deg, #162b26 0%, #1a1a1a 100%); }
+
+.card-desc {
+    font-size: 14px;
+    color: #bbb;
+    margin: 20px 0;
+    height: 40px;
+}
+
+.card-stats {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.stat { font-size: 18px; margin: 5px 0; }
+.stat strong { font-size: 22px; }
+
+.btn-connect {
+    background: white;
+    color: black;
+    border: none;
+    padding: 12px 50px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-connect:hover { background: #e0e0e0; }
+
+.price { margin-top: 25px; font-size: 14px; color: #bbb; }
+.price span { font-size: 24px; color: white; font-weight: bold; }
+
+.trial { font-size: 13px; color: #777; margin-top: 5px; }
+
+/* Badge for Max card */
+.badge {
+    position: absolute;
+    top: 20px;
+    right: -35px;
+    background: #34d399;
+    color: black;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 5px 40px;
+    transform: rotate(35deg);
+}
+
+.details-link {
+    color: white;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+/* Auth Page Styles */
+.auth-container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-form {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #333;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Адаптивність (Mobile) */
+@media (max-width: 768px) {
+    .cards-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
